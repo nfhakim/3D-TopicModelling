@@ -1,0 +1,18 @@
+# Reference only — the notebook installs what it needs inline (Colab).
+# Python 3.10+ recommended. The transformer models are heavy; a GPU helps.
+pandas
+numpy
+scikit-learn
+nltk
+wordcloud
+matplotlib
+seaborn
+torch
+transformers
+sentence-transformers
+gensim
+umap-learn
+hdbscan
+plotly
+bertopic
+tqdm
